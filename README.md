@@ -1,6 +1,12 @@
 <p align="center">
-  <img src="banner.png" alt="Project Logo" width="600" height="700" />
-<p align="center">
-Nominate Yourself here (Atabook Link)
+  <img src="stars.png" alt="stars" width="600" height="400" />
   <p align="center">
-    Requests may be slow so please be patient!
+<img src="bell.png" alt="stars" width="200" />
+
+<p align="center">
+Requests might be slow, due to the holidays. Please be patient when requesting.
+  <p align="center">
+    Nominate you, your friends, or someone you know here for a title! -->  
+    <p align="center">
+      Last Update: 24/12/26
+      
