@@ -8,6 +8,8 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
   <p align="center">
     Nominate you, your friends, or someone you know here for a title → <a href="https://liminaltitles.atabook.org/" target="_blank">Atabook</a>
     <p align="center">
+      Ask questions here → <a href="https://liminaltitles.straw.page/" target="_blank">Strawpage</a>
+    <p align="center">
       Last Update: 24/12/26
       <br>
             ㅤ
