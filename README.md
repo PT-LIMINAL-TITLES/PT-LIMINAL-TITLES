@@ -49,3 +49,7 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
                    <a href="https://github.com/Supreme-Angel" target="_blank">Supreme-Angel</a> — PT'S Gabriel (Ultrakill) ⋆
                    <p align="center">
                      <a href="https://github.com/Omi-lover" target="_blank">Omi-lover</a> — PT'S Room (Boisvert) ⋆
+                     <p align="center">
+                       <a href="https://github.com/MobIsmissingID" target="_blank">MobIsmissingID</a> — PT'S Yourmind/Mindmanlol954 (Wonderland.jar) ⋆
+                       <p align="center">
+                       <a href="https://github.com/only4fever" target="_blank">only4fever</a> — PT'S FateXx092 (Wonderland.jar) ⋆
