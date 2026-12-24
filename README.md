@@ -10,7 +10,7 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
     <p align="center">
       Ask questions here → <a href="https://liminaltitles.straw.page/" target="_blank">Strawpage</a>
     <p align="center">
-      Last Update: 24/12/26
+      Last Update: 25/12/26
       <br>
             ㅤ
       <p align="center">
