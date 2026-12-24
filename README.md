@@ -69,3 +69,7 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
         <a href="https://github.com/vladzej" target="_blank">vladzej</a> — PT'S Vladimir Makarov (Call of Duty) ⋆
           <p align="center">
             <a href="https://github.com/DucksEatBreads" target="_blank">DucksEatBreads</a> — PT'S John Constantine (DC) ⋆
+            <p align="center">
+              <a href="https://github.com/saezushi" target="_blank">saezushi</a> — PT'S Wanderer (Genshin Impact) ⋆
+              <p align="center">
+              <a href="https://github.com/T-wenty-four" target="_blank">T-wenty-four</a> — PT'S GroxMC (MCYT) ⋆
