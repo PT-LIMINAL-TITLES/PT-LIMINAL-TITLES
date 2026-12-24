@@ -23,7 +23,7 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
         <p align="center">
         ㅤ
   <p align="center">
-    Pt's Most active/friendly players: <a href="https://github.com/OlgaSinxer" target="_blank">OlgaSinxer</a>,  <a href="https://github.com/sweetdovey" target="_blank">sweetdovey</a> , <a href="https://github.com/Mayumixx" target="_blank">Mayumixx</a> , <a href="https://github.com/pupphen" target="_blank">pupphen</a>
+    Pt's Most active/friendly players: <a href="https://github.com/OlgaSinxer" target="_blank">OlgaSinxer</a>,  <a href="https://github.com/sweetdovey" target="_blank">sweetdovey</a> , <a href="https://github.com/Mayumixx" target="_blank">Mayumixx</a> , <a href="https://github.com/pupphen" target="_blank">pupphen</a> , <a href="https://github.com/Pale-Garden" target="_blank">Pale-Garden</a>
       <p align="center">
         ㅤ
         <p align="center">
@@ -73,3 +73,23 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
               <a href="https://github.com/saezushi" target="_blank">saezushi</a> — PT'S Wanderer (Genshin Impact) ⋆
               <p align="center">
               <a href="https://github.com/T-wenty-four" target="_blank">T-wenty-four</a> — PT'S GroxMC (MCYT) ⋆
+                <p align="center">
+                  <a href="https://github.com/angleterre-satw" target="_blank">angleterre-satw</a> — PT'S England (SatW) ⋆
+                  <p align="center">
+                    <a href="https://github.com/Pale-Garden" target="_blank">Pale-Garden</a> — PT'S Swight (MCYT) ⋆
+                    <p align="center">
+                      <a href="https://github.com/Creaking-Heart" target="_blank">Creaking-Heart</a> — PT'S Cubfan135 (MCYT) ⋆
+                      <p align="center">
+                        <a href="https://github.com/planetlordd" target="_blank">planetlordd</a> — PT'S Planetlord (Lifesteal SMP) ⋆
+                        <p align="center">
+                          <a href="https://github.com/antoneIIi" target="_blank">antoneIIi</a> — PT'S Orel (Moral Orel) ⋆
+                          <p align="center">
+                            <a href="https://github.com/soapgaz" target="_blank">soapgaz</a> — PT'S Simon "Ghost " Riley (Call of duty) ⋆
+<p align="center">
+  <a href="https://github.com/Aspenolia" target="_blank">Aspenolia</a> — PT'S Aspen/AzureWrath (Forsaken) ⋆
+  <p align="center">
+    <a href="https://github.com/N0VALIT3" target="_blank">N0VALIT3</a> — PT'S Medkit (PHIGHTING!) ⋆
+    <p align="center">
+      <a href="https://github.com/sspoke" target="_blank">sspoke</a> — PT'S Saparata (MCYT) ⋆
+      <p align="center">
+        <a href="https://github.com/theemotionalside" target="_blank">theemotionalside</a> — PT'S The Heart (Chonny's Charming Chaos Compendium) ⋆
