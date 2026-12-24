@@ -19,7 +19,7 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
   <p align="center">
     Pt's Most active/friendly players:
     <p align="center">
-      Pt's Top C+h'ers
+      Pt's Top C+h'ers:
       <p align="center">
       ㅤ
       <p align="center">
