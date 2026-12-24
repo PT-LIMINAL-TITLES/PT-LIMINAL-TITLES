@@ -38,3 +38,7 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
                <a href="https://github.com/OlgaSinxer" target="_blank">OlgaSinxer</a> — PT'S User (DecodedCollective) ⋆
                <p align="center">
                  <a href="https://github.com/sweetdovey" target="_blank">sweetdovey</a> — PT'S One (BFDI) ⋆
+                 <p align="center">
+                   <a href="https://github.com/Supreme-Angel" target="_blank">Supreme-Angel</a> — PT'S Gabriel (Ultrakill) ⋆
+                   <p align="center">
+                     <a href="https://github.com/Omi-lover" target="_blank">Omi-lover</a> — PT'S Room (Boisvert) ⋆
