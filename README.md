@@ -1,7 +1,7 @@
 <p align="center">
   <img src="stars.png" alt="stars" width="600" height="400" />
   <p align="center">
-<img src="bell.png" alt="stars" width="200" />
+<img src="bell.png" alt="bell" width="200" />
 
 <p align="center">
 Requests might be slow, due to the holidays. Please be patient when requesting. ♡
@@ -10,10 +10,22 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
     <p align="center">
       Last Update: 24/12/26
       <br>
+            ㅤ
+      <p align="center">
+      <p align="center">
+      <img src="divider.png" alt="bell" width="300" />
 <p align="center">
    Pt's Best builders:
   <p align="center">
     Pt's Most active/friendly players:
     <p align="center">
-      
+      Pt's Top C+h'ers
+      <p align="center">
+      ㅤ
+      <p align="center">
+              ㅤ
+      <p align="center">
+              ㅤ
+      <p align="center">
+        Character Titles:
       
