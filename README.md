@@ -55,3 +55,5 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
                        <a href="https://github.com/only4fever" target="_blank">only4fever</a> — PT'S FateXx092 (Wonderland.jar) ⋆
                          <p align="center">
                            <a href="https://github.com/sp2ke" target="_blank">sp2ke</a> — PT'S Spokeishere (MCYT) ⋆
+<p align="center">
+  <a href="https://github.com/hirruverse" target="_blank">hirruverse</a> — PT'S Stanford Pines (Gravity Falls) ⋆
