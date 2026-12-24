@@ -63,3 +63,9 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
     <a href="https://github.com/pupphen" target="_blank">pupphen</a> — PT'S Ashswag (Unstable SMP) ⋆
     <p align="center">
       <a href="https://github.com/VArtfultrust" target="_blank">VArtfultrust</a> — PT'S Squiddo (Unstable SMP) ⋆
+      <p align="center">
+        <a href="https://github.com/aphnic" target="_blank">aphnic</a> — PT'S John “Soap” MacTavish (Call of Duty) ⋆
+        <p align="center">
+        <a href="https://github.com/vladzej" target="_blank">vladzej</a> — PT'S Vladimir Makarov (Call of Duty) ⋆
+          <p align="center">
+            <a href="https://github.com/DucksEatBreads" target="_blank">DucksEatBreads</a> — PT'S John Constantine (DC) ⋆
