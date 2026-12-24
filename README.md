@@ -27,5 +27,6 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
       <p align="center">
               ㅤ
       <p align="center">
-        Character Titles:
-      
+        Not in Order 𝜗ৎ Character Titles:
+        <p align="center">
+        <a href="https://github.com/MlSANTHR0PY" target="_blank">MlSANTHR0PY</a> — PT'S Rex (Silver Palace) ⋆
