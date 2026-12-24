@@ -17,7 +17,7 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
       <p align="center">
       <img src="divider.png" alt="bell" width="300" />
 <p align="center">
-   Pt's Best builders:
+   Pt's Best builders: No one yet.
         <p align="center">
         ㅤ
         <p align="center">
