@@ -23,7 +23,7 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
         <p align="center">
         ㅤ
   <p align="center">
-    Pt's Most active/friendly players: <a href="https://github.com/OlgaSinxer" target="_blank">OlgaSinxer</a>,  <a href="https://github.com/sweetdovey" target="_blank">sweetdovey</a> , <a href="https://github.com/Mayumixx" target="_blank">Mayumixx</a>
+    Pt's Most active/friendly players: <a href="https://github.com/OlgaSinxer" target="_blank">OlgaSinxer</a>,  <a href="https://github.com/sweetdovey" target="_blank">sweetdovey</a> , <a href="https://github.com/Mayumixx" target="_blank">Mayumixx</a> , <a href="https://github.com/pupphen" target="_blank">pupphen</a>
       <p align="center">
         ㅤ
         <p align="center">
