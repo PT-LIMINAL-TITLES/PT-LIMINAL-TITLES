@@ -10,7 +10,7 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
     <p align="center">
       Ask questions here → <a href="https://liminaltitles.straw.page/" target="_blank">Strawpage</a>
     <p align="center">
-      Last Update: 25/12/26
+      Last Update: 26/12/26
       <br>
             ㅤ
       <p align="center">
@@ -99,3 +99,9 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
             <a href="https://github.com/twottimey" target="_blank">twottimey</a> — PT'S TwoTime (Forsaken) ⋆
             <p align="center">
               <a href="https://github.com/2099s" target="_blank">2099s</a> — PT'S Miguel O'Hara (ATSV/Marvel Comics) ⋆
+              <p align="center">
+               <a href="https://github.com/pupmikaw" target="_blank">pupikaw</a> — PT'S Minutetech (Unstable Universe) ⋆
+                <p align="center">
+                 <a href="https://github.com/pupkang" target="_blank">pupkang</a> — PT'S Leow0ok (Unstable Universe) ⋆
+
+              
