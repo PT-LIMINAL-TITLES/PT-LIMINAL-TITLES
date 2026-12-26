@@ -28,7 +28,7 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
         ㅤ
         <p align="center">
         ㅤ
-      Pt's Top C+h'ers: <a href="https://github.com/SpawnKilla0123" target="_blank">SpawnKilla0123</a> , <a href="https://github.com/OlgaSinxer" target="_blank">OlgaSinxer</a> , <a href="https://github.com/MobIsmissingID" target="_blank">MobIsmissingID</a> , <a href="https://github.com/only4fever" target="_blank">only4fever</a>
+      Pt's Top C+h'ers: <a href="https://github.com/SpawnKilla0123" target="_blank">SpawnKilla0123</a> , <a href="https://github.com/OlgaSinxer" target="_blank">OlgaSinxer</a> , <a href="https://github.com/MobIsmissingID" target="_blank">MobIsmissingID</a> , <a href="https://github.com/only4fever" target="_blank">only4fever</a> <a href="https://github.com/SweetMeIodys" target="_blank">SweetMeIodys</a>
       <p align="center">
       ㅤ
       <p align="center">
@@ -107,5 +107,6 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
                     <a href="https://github.com/Crxcifiedsklls" target="_blank">Crxcifiedsklls</a> — PT'S Gintoki (Gintama) ⋆
                     <p align="center">
                       <a href="https://github.com/fou11egacy" target="_blank">fou11egacy</a> — PT'S Tartaglia (Genshin Impact) ⋆
-
+<p align="center">
+  <a href="https://github.com/SweetMeIodys" target="_blank">SweetMeIodys</a> — PT'S Elliot (Forsaken) ⋆
               
