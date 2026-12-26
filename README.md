@@ -111,3 +111,8 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
   <a href="https://github.com/SweetMeIodys" target="_blank">SweetMeIodys</a> — PT'S Elliot (Forsaken) ⋆
     <p align="center">
       <a href="https://github.com/pupvalite" target="_blank">pupvalite</a> — PT'S Astro Novalite (Dandy’s World) ⋆
+      <p align="center">
+        <a href="https://github.com/S0larSicle" target="_blank">S0larSicle</a> — PT'S Jerma985 (Content Creator) ⋆
+
+
+      
