@@ -105,5 +105,7 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
                  <a href="https://github.com/pupkang" target="_blank">pupkang</a> — PT'S Leow0ok (Unstable Universe) ⋆
                   <p align="center">
                     <a href="https://github.com/Crxcifiedsklls" target="_blank">Crxcifiedsklls</a> — PT'S Gintoki (Gintama) ⋆
+                    <p align="center">
+                      <a href="https://github.com/fou11egacy" target="_blank">fou11egacy</a> — PT'S Tartaglia (Genshin Impact) ⋆
 
               
