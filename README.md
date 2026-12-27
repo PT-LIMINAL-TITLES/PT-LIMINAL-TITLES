@@ -10,7 +10,7 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
     <p align="center">
       Ask questions here → <a href="https://liminaltitles.straw.page/" target="_blank">Strawpage</a>
     <p align="center">
-      Last Update: 26/12/26
+      Last Update: 27/12/26
       <br>
             ㅤ
       <p align="center">
@@ -28,7 +28,7 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
         ㅤ
         <p align="center">
         ㅤ
-      Pt's Top C+h'ers: <a href="https://github.com/SpawnKilla0123" target="_blank">SpawnKilla0123</a> , <a href="https://github.com/OlgaSinxer" target="_blank">OlgaSinxer</a> , <a href="https://github.com/MobIsmissingID" target="_blank">MobIsmissingID</a> , <a href="https://github.com/only4fever" target="_blank">only4fever</a> <a href="https://github.com/SweetMeIodys" target="_blank">SweetMeIodys</a>
+      Pt's Top C+h'ers: <a href="https://github.com/SpawnKilla0123" target="_blank">SpawnKilla0123</a> , <a href="https://github.com/OlgaSinxer" target="_blank">OlgaSinxer</a> , <a href="https://github.com/MobIsmissingID" target="_blank">MobIsmissingID</a> , <a href="https://github.com/only4fever" target="_blank">only4fever</a> , <a href="https://github.com/SweetMeIodys" target="_blank">SweetMeIodys</a>
       <p align="center">
       ㅤ
       <p align="center">
@@ -113,6 +113,15 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
       <a href="https://github.com/pupvalite" target="_blank">pupvalite</a> — PT'S Astro Novalite (Dandy’s World) ⋆
       <p align="center">
         <a href="https://github.com/S0larSicle" target="_blank">S0larSicle</a> — PT'S Jerma985 (Content Creator) ⋆
-
-
-      
+        <p align="center">
+          <a href="https://github.com/Yunilaili" target="_blank">Yunilaili</a> — PT'S Xeladrag (VoidCult Roblox) ⋆
+          <p align="center">
+            <a href="https://github.com/courtofgotham" target="_blank">courtofgotham</a> — PT'S Tim Drake (DC) ⋆
+            <p align="center">
+              <a href="https://github.com/dyna-m1ght" target="_blank">dyna-m1ght</a> — PT'S Dabi (MHA) ⋆
+              <p align="center">
+                <a href="https://github.com/JADE3E" target="_blank">JADE3E</a> — PT'S Amo (Gachiakuta) ⋆
+                <p align="center">
+                  <a href="https://github.com/sanguinesilence" target="_blank">sanguinesilence</a> — PT'S Blot (Dandy's World) ⋆
+                  <p align="center">
+                    <a href="https://github.com/panacealove" target="_blank">panacealove</a> — PT'S ParrotX2 (UU/MCYT) ⋆
