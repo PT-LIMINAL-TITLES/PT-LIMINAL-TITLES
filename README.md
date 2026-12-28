@@ -137,3 +137,5 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
       <a href="https://github.com/S4NDRONE" target="_blank">S4NDRONE</a> — PT'S Sandrone (Genshin Impact) ⋆
       <p align="center">
         <a href="https://github.com/saucebxsss" target="_blank">saucebxsss</a> — PT'S Katie B (QSMP) ⋆
+        <p align="center">
+          <a href="https://github.com/spokefied" target="_blank">spokefied</a> — PT'S RoshamboGames (LS/MCYT) ⋆
