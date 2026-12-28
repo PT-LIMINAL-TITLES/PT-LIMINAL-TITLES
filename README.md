@@ -23,7 +23,7 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
         <p align="center">
         ㅤ
   <p align="center">
-    Pt's Most active/friendly players: <a href="https://github.com/OlgaSinxer" target="_blank">OlgaSinxer</a>,  <a href="https://github.com/sweetdovey" target="_blank">sweetdovey</a> , <a href="https://github.com/Mayumixx" target="_blank">Mayumixx</a> , <a href="https://github.com/pupphen" target="_blank">pupphen</a> , <a href="https://github.com/MobIsmissingID" target="_blank">MobIsmissingID</a> , <a href="https://github.com/Pale-Garden" target="_blank">Pale-Garden</a> , <a href="https://github.com/N0VALIT3" target="_blank">N0VALIT3</a> , <a href="https://github.com/only4fever" target="_blank">only4fever</a>
+    Pt's Most active/friendly players: <a href="https://github.com/OlgaSinxer" target="_blank">OlgaSinxer</a>,  <a href="https://github.com/sweetdovey" target="_blank">sweetdovey</a> , <a href="https://github.com/Mayumixx" target="_blank">Mayumixx</a> , <a href="https://github.com/pupphen" target="_blank">pupphen</a> , <a href="https://github.com/MobIsmissingID" target="_blank">MobIsmissingID</a> , <a href="https://github.com/Pale-Garden" target="_blank">Pale-Garden</a> , <a href="https://github.com/N0VALIT3" target="_blank">N0VALIT3</a> , <a href="https://github.com/only4fever" target="_blank">only4fever</a> , <a href="https://github.com/Chemicalshot" target="_blank">Chemicalshot</a>
       <p align="center">
         ㅤ
         <p align="center">
@@ -125,3 +125,15 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
                   <a href="https://github.com/sanguinesilence" target="_blank">sanguinesilence</a> — PT'S Blot (Dandy's World) ⋆
                   <p align="center">
                     <a href="https://github.com/panacealove" target="_blank">panacealove</a> — PT'S ParrotX2 (UU/MCYT) ⋆
+                    <p align="center">
+                      <a href="https://github.com/fragileflaw" target="_blank">fragileflaw</a> — PT'S Argos (Silver palace) ⋆
+                      <p align="center">
+                        <a href="https://github.com/putmetorestimnotyourstosave" target="_blank">putmetorestimnotyourstosave</a> — PT'S Bryan Hodukavich (Resident Evil Movie) ⋆
+<p align="center">
+<a href="https://github.com/Chemicalshot" target="_blank">Chemicalshot</a> — PT'S Wemmbu (UU/MCYT) ⋆
+  <p align="center">
+    <a href="https://github.com/WanderersWife" target="_blank">WanderersWife</a> — PT'S Kabukimono (Genshin Impact) ⋆
+    <p align="center">
+      <a href="https://github.com/S4NDRONE" target="_blank">S4NDRONE</a> — PT'S Sandrone (Genshin Impact) ⋆
+      <p align="center">
+        <a href="https://github.com/saucebxsss" target="_blank">saucebxsss</a> — PT'S Katie B (QSMP) ⋆
