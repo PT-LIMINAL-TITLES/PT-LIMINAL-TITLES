@@ -139,3 +139,9 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
         <a href="https://github.com/saucebxsss" target="_blank">saucebxsss</a> — PT'S Katie B (QSMP) ⋆
         <p align="center">
           <a href="https://github.com/spokefied" target="_blank">spokefied</a> — PT'S RoshamboGames (LS/MCYT) ⋆
+          <p align="center">
+            <a href="https://github.com/PastelMayhem" target="_blank">PastelMayhem</a> — PT'S Yatta (Dandy's World) ⋆
+<p align="center">
+  <a href="https://github.com/NariTheMakoSh4rk" target="_blank">NariTheMakoSh4rk</a> — PT'S Contractee (Forsaken) ⋆
+  <p align="center">
+    <a href="https://github.com/ann1hilation" target="_blank">ann1hilation</a> — PT'S Tyler Durden (Fight Club) ⋆
