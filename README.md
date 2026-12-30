@@ -10,7 +10,7 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
     <p align="center">
       Ask questions here → <a href="https://liminaltitles.straw.page/" target="_blank">Strawpage</a>
     <p align="center">
-      Last Update: 28/12/26
+      Last Update: 30/12/26
       <br>
             ㅤ
       <p align="center">
@@ -145,3 +145,5 @@ Requests might be slow, due to the holidays. Please be patient when requesting. 
   <a href="https://github.com/NariTheMakoSh4rk" target="_blank">NariTheMakoSh4rk</a> — PT'S Contractee (Forsaken) ⋆
   <p align="center">
     <a href="https://github.com/ann1hilation" target="_blank">ann1hilation</a> — PT'S Tyler Durden (Fight Club) ⋆
+    <p align="center">
+      <a href="https://github.com/DreamsAndRJX" target="_blank">DreamsAndRJX</a> — PT'S Lieutenant Finn (Slendytubbies) ⋆
